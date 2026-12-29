@@ -1,0 +1,448 @@
+{
+  "strips": [
+    {
+      "name": "01 | Original foley - cleaned (radar, gate, blast)",
+      "file": "Audio/Stems/01_Legacy_Foley_Cleaned.wav",
+      "frame": 1,
+      "channel": 6,
+      "volume": 1
+    },
+    {
+      "name": "02 | Original music - unchanged beat sync",
+      "file": "Audio/Stems/02_Original_Theme.wav",
+      "frame": 3961,
+      "channel": 7,
+      "volume": 1
+    },
+    {
+      "name": "03 | Ghostpocalypse - bridge to bunker, ducked inside",
+      "file": "Audio/Stems/03_Ghostpocalypse_Underscore.wav",
+      "frame": 1,
+      "channel": 8,
+      "volume": 1
+    },
+    {
+      "name": "Footstep 01 R | contact 9",
+      "file": "Audio/Stems/04_Footstep_01.wav",
+      "frame": 7,
+      "channel": 9,
+      "volume": 0.624
+    },
+    {
+      "name": "Footstep 02 L | contact 29",
+      "file": "Audio/Stems/04_Footstep_02.wav",
+      "frame": 27,
+      "channel": 9,
+      "volume": 0.681
+    },
+    {
+      "name": "Footstep 03 R | contact 69",
+      "file": "Audio/Stems/04_Footstep_03.wav",
+      "frame": 67,
+      "channel": 9,
+      "volume": 0.7
+    },
+    {
+      "name": "Footstep 04 L | contact 109",
+      "file": "Audio/Stems/04_Footstep_04.wav",
+      "frame": 107,
+      "channel": 9,
+      "volume": 0.865
+    },
+    {
+      "name": "Footstep 05 R | contact 145",
+      "file": "Audio/Stems/04_Footstep_05.wav",
+      "frame": 143,
+      "channel": 9,
+      "volume": 0.81
+    },
+    {
+      "name": "Footstep 06 L | contact 185",
+      "file": "Audio/Stems/04_Footstep_06.wav",
+      "frame": 183,
+      "channel": 9,
+      "volume": 0.721
+    },
+    {
+      "name": "Footstep 07 R | contact 225",
+      "file": "Audio/Stems/04_Footstep_07.wav",
+      "frame": 223,
+      "channel": 9,
+      "volume": 0.899
+    },
+    {
+      "name": "Footstep 08 L | contact 265",
+      "file": "Audio/Stems/04_Footstep_08.wav",
+      "frame": 263,
+      "channel": 9,
+      "volume": 0.743
+    },
+    {
+      "name": "Footstep 09 R | contact 305",
+      "file": "Audio/Stems/04_Footstep_01.wav",
+      "frame": 303,
+      "channel": 9,
+      "volume": 0.779
+    },
+    {
+      "name": "Footstep 10 L | contact 345",
+      "file": "Audio/Stems/04_Footstep_02.wav",
+      "frame": 343,
+      "channel": 9,
+      "volume": 0.885
+    },
+    {
+      "name": "Footstep 11 R | contact 381",
+      "file": "Audio/Stems/04_Footstep_03.wav",
+      "frame": 379,
+      "channel": 9,
+      "volume": 0.703
+    },
+    {
+      "name": "Footstep 12 L | contact 425",
+      "file": "Audio/Stems/04_Footstep_04.wav",
+      "frame": 423,
+      "channel": 9,
+      "volume": 0.848
+    },
+    {
+      "name": "Footstep 13 R | contact 461",
+      "file": "Audio/Stems/04_Footstep_05.wav",
+      "frame": 459,
+      "channel": 9,
+      "volume": 0.831
+    },
+    {
+      "name": "Footstep 14 L | contact 501",
+      "file": "Audio/Stems/04_Footstep_06.wav",
+      "frame": 499,
+      "channel": 9,
+      "volume": 0.71
+    },
+    {
+      "name": "Footstep 15 R | contact 541",
+      "file": "Audio/Stems/04_Footstep_07.wav",
+      "frame": 539,
+      "channel": 9,
+      "volume": 0.893
+    },
+    {
+      "name": "Footstep 16 L | contact 581",
+      "file": "Audio/Stems/04_Footstep_08.wav",
+      "frame": 579,
+      "channel": 9,
+      "volume": 0.762
+    },
+    {
+      "name": "Footstep 17 R | contact 621",
+      "file": "Audio/Stems/04_Footstep_01.wav",
+      "frame": 619,
+      "channel": 9,
+      "volume": 0.759
+    },
+    {
+      "name": "Footstep 18 L | contact 661",
+      "file": "Audio/Stems/04_Footstep_02.wav",
+      "frame": 659,
+      "channel": 9,
+      "volume": 0.894
+    },
+    {
+      "name": "Footstep 19 R | contact 697",
+      "file": "Audio/Stems/04_Footstep_03.wav",
+      "frame": 695,
+      "channel": 9,
+      "volume": 0.711
+    },
+    {
+      "name": "Footstep 20 L | contact 1106",
+      "file": "Audio/Stems/04_Footstep_04.wav",
+      "frame": 1104,
+      "channel": 9,
+      "volume": 0.663
+    },
+    {
+      "name": "Footstep 21 R | contact 1149",
+      "file": "Audio/Stems/04_Footstep_05.wav",
+      "frame": 1147,
+      "channel": 9,
+      "volume": 0.68
+    },
+    {
+      "name": "Footstep 22 L | contact 1191",
+      "file": "Audio/Stems/04_Footstep_06.wav",
+      "frame": 1189,
+      "channel": 9,
+      "volume": 0.562
+    },
+    {
+      "name": "Footstep 23 R | contact 1234",
+      "file": "Audio/Stems/04_Footstep_07.wav",
+      "frame": 1232,
+      "channel": 9,
+      "volume": 0.707
+    },
+    {
+      "name": "Footstep 24 L | contact 1284",
+      "file": "Audio/Stems/04_Footstep_08.wav",
+      "frame": 1282,
+      "channel": 9,
+      "volume": 0.625
+    },
+    {
+      "name": "Footstep 25 R | contact 1327",
+      "file": "Audio/Stems/04_Footstep_01.wav",
+      "frame": 1325,
+      "channel": 9,
+      "volume": 0.593
+    },
+    {
+      "name": "Footstep 26 L | contact 1369",
+      "file": "Audio/Stems/04_Footstep_02.wav",
+      "frame": 1367,
+      "channel": 9,
+      "volume": 0.719
+    },
+    {
+      "name": "Footstep 27 R | contact 1412",
+      "file": "Audio/Stems/04_Footstep_03.wav",
+      "frame": 1410,
+      "channel": 9,
+      "volume": 0.578
+    },
+    {
+      "name": "Footstep 28 L | contact 1454",
+      "file": "Audio/Stems/04_Footstep_04.wav",
+      "frame": 1452,
+      "channel": 9,
+      "volume": 0.646
+    },
+    {
+      "name": "Footstep 29 R | contact 1496",
+      "file": "Audio/Stems/04_Footstep_05.wav",
+      "frame": 1494,
+      "channel": 9,
+      "volume": 0.694
+    },
+    {
+      "name": "Footstep 30 L | contact 1539",
+      "file": "Audio/Stems/04_Footstep_06.wav",
+      "frame": 1537,
+      "channel": 9,
+      "volume": 0.56
+    },
+    {
+      "name": "Footstep 31 R | contact 1581",
+      "file": "Audio/Stems/04_Footstep_07.wav",
+      "frame": 1579,
+      "channel": 9,
+      "volume": 0.697
+    },
+    {
+      "name": "Footstep 32 L | contact 1632",
+      "file": "Audio/Stems/04_Footstep_08.wav",
+      "frame": 1630,
+      "channel": 9,
+      "volume": 0.642
+    },
+    {
+      "name": "Silenced pistol 1 | muzzle flash 1793",
+      "file": "Audio/Stems/05_Silenced_Pistol_Hit.wav",
+      "frame": 1791,
+      "channel": 10,
+      "volume": 1
+    },
+    {
+      "name": "Silenced pistol 2 | muzzle flash 2479",
+      "file": "Audio/Stems/05_Silenced_Pistol_Hit.wav",
+      "frame": 2477,
+      "channel": 10,
+      "volume": 0.9
+    },
+    {
+      "name": "Silenced pistol 3 | muzzle flash 2619",
+      "file": "Audio/Stems/05_Silenced_Pistol_Hit.wav",
+      "frame": 2617,
+      "channel": 10,
+      "volume": 0.9
+    },
+    {
+      "name": "06 | ElevenLabs radio / narrator - staircase",
+      "file": "Audio/Stems/06_ElevenLabs_Stairs.wav",
+      "frame": 2964,
+      "channel": 11,
+      "volume": 1
+    },
+    {
+      "name": "07 | DB5 car chase - rev / pass / recede",
+      "file": "Audio/Stems/07_DB5_Chase_SFX.wav",
+      "frame": 4921,
+      "channel": 12,
+      "volume": 1
+    }
+  ],
+  "contacts": [
+    [
+      9,
+      9,
+      "R"
+    ],
+    [
+      29,
+      29,
+      "L"
+    ],
+    [
+      69,
+      69,
+      "R"
+    ],
+    [
+      109,
+      109,
+      "L"
+    ],
+    [
+      145,
+      145,
+      "R"
+    ],
+    [
+      185,
+      185,
+      "L"
+    ],
+    [
+      225,
+      225,
+      "R"
+    ],
+    [
+      265,
+      265,
+      "L"
+    ],
+    [
+      305,
+      305,
+      "R"
+    ],
+    [
+      345,
+      345,
+      "L"
+    ],
+    [
+      381,
+      381,
+      "R"
+    ],
+    [
+      425,
+      425,
+      "L"
+    ],
+    [
+      461,
+      461,
+      "R"
+    ],
+    [
+      501,
+      501,
+      "L"
+    ],
+    [
+      541,
+      541,
+      "R"
+    ],
+    [
+      581,
+      581,
+      "L"
+    ],
+    [
+      621,
+      621,
+      "R"
+    ],
+    [
+      661,
+      661,
+      "L"
+    ],
+    [
+      697,
+      697,
+      "R"
+    ],
+    [
+      1106,
+      733,
+      "L"
+    ],
+    [
+      1149,
+      753,
+      "R"
+    ],
+    [
+      1191,
+      773,
+      "L"
+    ],
+    [
+      1234,
+      793,
+      "R"
+    ],
+    [
+      1284,
+      817,
+      "L"
+    ],
+    [
+      1327,
+      837,
+      "R"
+    ],
+    [
+      1369,
+      857,
+      "L"
+    ],
+    [
+      1412,
+      877,
+      "R"
+    ],
+    [
+      1454,
+      897,
+      "L"
+    ],
+    [
+      1496,
+      917,
+      "R"
+    ],
+    [
+      1539,
+      937,
+      "L"
+    ],
+    [
+      1581,
+      957,
+      "R"
+    ],
+    [
+      1632,
+      981,
+      "L"
+    ]
+  ],
+  "peak": 0.69049072265625,
+  "scale": 1
+}
