@@ -2,7 +2,7 @@
 
 
 | Anggota | Nama | NRP |
-| :--- | :---: | ---: |
+| :--- | :--- | :--- |
 | 1 | Seifeldein Akbar | 5054241032 |
 | 2 | Nazhif Berlian Nashrullah | 5054241035 |
 | 3 | Mohammad Akmal Fayyazi | 5054241045 |
