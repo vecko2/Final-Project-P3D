@@ -1,4 +1,11 @@
-# James Bond 007 — Final Project Pemodelan 3D
+# Final Project Pemodelan 3D
+
+
+| Anggota | Nama | NRP |
+| :--- | :---: | ---: |
+| 1 | Seifeldein Akbar | 5054241032 |
+| 2 | Nazhif Berlian Nashrullah | 5054241035 |
+| 3 | Mohammad Akmal Fayyazi | 5054241045 |
 
 Film animasi sinematik 3D berdurasi satu menit yang dibuat di Blender untuk Final Project mata kuliah Pemodelan 3D, Institut Teknologi Sepuluh Nopember (ITS).
 
