@@ -70,12 +70,6 @@ James Bond 007/
 
 Untuk membuka proyek secara lengkap, clone repository dengan Git LFS, jalankan `git lfs pull`, lalu buka `James Bond 007/James Bond.blend` di Blender. Pertahankan susunan folder aset dan audio agar referensi file relatif tetap dapat diakses. Kelengkapan paket bergantung pada kontribusi seluruh anggota kelompok.
 
-## Tim
-
-- Nazhif Berlian Nashrullah
-- Fayyazi
-- Seif
-
 ## Kredit Aset dan Referensi
 
 Model karakter James Bond (hughestech), prajurit Tactical Soldier 02 (Dolphin Studio), dan properti senjata Weapons Sampler (Akuyzer) berasal dari aset pihak ketiga. Animasi karakter memanfaatkan Adobe Mixamo. Referensi teknis: [Blender Manual](https://docs.blender.org/manual/en/latest/), [Mixamo](https://www.mixamo.com/), serta dokumentasi kredit aset dan audio pada paket proyek. 
