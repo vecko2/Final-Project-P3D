@@ -7,8 +7,6 @@
 | 2 | Nazhif Berlian Nashrullah | 5054241035 |
 | 3 | Mohammad Akmal Fayyazi | 5054241045 |
 
-Film animasi sinematik 3D berdurasi satu menit yang dibuat di Blender untuk Final Project mata kuliah Pemodelan 3D, Institut Teknologi Sepuluh Nopember (ITS).
-
 ![Cuplikan film: pengejaran Aston Martin DB5](docs/images/chase.jpg)
 
 ## Konsep
